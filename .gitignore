@@ -1,0 +1,30 @@
+# --- IntelliJ / IDE ---
+# We keep .idea/artifacts, .idea/libraries and .idea/runConfigurations (useful
+# for reproducible builds and the JAR artifact), but ignore everything else.
+.idea/*
+!.idea/artifacts/
+!.idea/libraries/
+!.idea/runConfigurations/
+*.iml
+*.iws
+*.ipr
+workspace.xml
+shelf/
+
+# --- Build output ---
+/out/
+/build/
+/target/
+/bin/
+
+# --- Compiled class files / JAR artefacts (JAR is rebuilt on demand) ---
+*.class
+*.jar
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# --- Logs ---
+*.log
